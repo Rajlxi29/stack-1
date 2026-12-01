@@ -1,0 +1,12 @@
+{"ts": "2026-21-12/01/2612:21:0812:21:08", "event": "run_start"}
+{"id": "1", "intent": {"intent": "other", "confidence": 0.99}, "ts": "2026-21-12/01/2612:21:1412:21:14", "event": "skipped"}
+{"id": "2", "intent": {"intent": "other", "confidence": 0.95}, "ts": "2026-21-12/01/2612:21:2912:21:29", "event": "skipped"}
+{"id": "3", "intent": {"intent": "other", "confidence": 0.98}, "ts": "2026-21-12/01/2612:21:3112:21:31", "event": "skipped"}
+{"id": "4", "intent": {"intent": "other", "confidence": 0.95}, "ts": "2026-21-12/01/2612:21:3412:21:34", "event": "skipped"}
+{"id": "5", "to": "faakee196@gmail.com", "slots": ["Wed 02 Dec, 10:00 AM IST", "Wed 02 Dec, 11:00 AM IST", "Wed 02 Dec, 12:00 PM IST"], "ts": "2026-21-12/01/2612:21:3912:21:39", "event": "drafted_pending_approval"}
+{"id": "5", "ts": "2026-21-12/01/2612:21:3912:21:39", "event": "followup_added"}
+{"id": "6", "intent": {"intent": "other", "confidence": 0.98}, "ts": "2026-21-12/01/2612:21:4012:21:40", "event": "skipped"}
+{"id": "7", "intent": {"intent": "other", "confidence": 0.9}, "ts": "2026-21-12/01/2612:21:4112:21:41", "event": "skipped"}
+{"id": "8", "intent": {"intent": "other", "confidence": 0.95}, "ts": "2026-21-12/01/2612:21:4612:21:46", "event": "skipped"}
+{"ts": "2026-21-12/01/2612:21:4612:21:46", "event": "run_end"}
+{"ts": "2026-22-12/01/2612:22:1612:22:16", "event": "halt_by_kill_switch"}
