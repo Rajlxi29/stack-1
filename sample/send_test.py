@@ -7,7 +7,7 @@ load_dotenv()
 USER, PWD = os.getenv("gmailuser"), os.getenv("gmailpassword")
 
 TESTS = [
-    ("Checking", "checking the audit.jsonl")
+    ("Meet", "tell me the time when you are ready to meet")
 ]
 
 with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
