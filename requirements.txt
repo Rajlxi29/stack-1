@@ -1,0 +1,6 @@
+
+python-dotenv
+icalendar
+recurring-ical-events
+requests
+anthropic
