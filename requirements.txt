@@ -1,4 +1,3 @@
-
 python-dotenv
 icalendar
 recurring-ical-events

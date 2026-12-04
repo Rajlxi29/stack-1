@@ -2,6 +2,7 @@ import smtplib, imaplib, os, email, time
 from email.message import EmailMessage
 from email.header import decode_header, make_header
 from dotenv import load_dotenv
+import mimetypes
 
 load_dotenv()
 
@@ -38,13 +39,23 @@ def read_inbox(limit=10):
     m.logout()
     return out
 
-def draft_reply(to, subject, body, in_reply_to=None):
-    """Save to Gmail Drafts (no sending)."""
+def _build(to, subject, body, in_reply_to=None, attachments=None):
     msg = EmailMessage()
-    msg["From"], msg["To"] = USER, to
-    msg["Subject"] = subject if subject.lower().startswith("re:") else f"Re: {subject}"
+    msg["FROM"], msg["To"] = USER, to
+    msg["subject"] = subject if subject.lower().startswith("re:") else f"Re: {subject}"
     if in_reply_to: msg["In-Reply-To"] = in_reply_to
     msg.set_content(body)
+
+    for path in attachments or []:
+        ctype, _ = mimetypes.guess_type(path)
+        maintype, subtype = (ctype or "application/octet-stream").split("/",1)
+        with open(path, "rb") as f:
+            msg.add_attachment(f.read(), maintype=maintype, subtype=subtype, filename=os.path.basename(path))
+    return msg
+
+def draft_reply(to, subject, body, in_reply_to=None, attachments=None):
+    """Save to Gmail Drafts (no sending)."""
+    msg = _build(to, subject, body, in_reply_to, attachments)
     m = _imap()
     m.append("[Gmail]/Drafts", "\\Draft", imaplib.Time2Internaldate(time.time()), msg.as_bytes())
     m.logout()
