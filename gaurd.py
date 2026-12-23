@@ -1,7 +1,7 @@
 import json, os, re, time
 
 def log(event, **kw):
-    kw.update(ts=time.strftime("%Y-%M-%D%T%H:%M:%S"), event=event)
+    kw.update(ts=time.strftime("%Y-%m-%dT%H:%M:%S"), event=event)
     with open("audit.jsonl", "a", encoding="utf-8") as f:
         f.write(json.dumps(kw, ensure_ascii=False)+"\n")
 

@@ -1,6 +1,152 @@
-{"ts": "2026-54-12/01/2612:54:5612:54:56", "event": "run_start"}
-{"error": "Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit", "ts": "2026-55-12/01/2612:55:0612:55:06", "event": "classifier_error"}
-{"model": {}, "note": "keyword_mismatch, escalate", "ts": "2026-55-12/01/2612:55:0612:55:06", "event": "classifier_disagreement"}
-{"id": "8", "error": "cannot access local variable 'm' where it is not associated with a value", "ts": "2026-55-12/01/2612:55:0612:55:06", "event": "error"}
-{"ts": "2026-55-12/01/2612:55:0612:55:06", "event": "run_end"}
-{"ts": "2026-55-12/01/2612:55:1512:55:15", "event": "halt_by_user"}
+{"ts": "2026-12-02T12:01:16", "event": "run_start"}
+{"id": "9", "to": "faakee196@gmail.com", "slots": ["Thu 03 Dec, 10:00 AM IST", "Thu 03 Dec, 11:00 AM IST", "Thu 03 Dec, 12:00 PM IST"], "ts": "2026-12-02T12:01:32", "event": "drafted_pending_approval"}
+{"id": "9", "ts": "2026-12-02T12:01:32", "event": "followup_added"}
+{"id": "10", "to": "faaakee97@gmail.com", "slots": ["Thu 03 Dec, 10:00 AM IST", "Thu 03 Dec, 11:00 AM IST", "Thu 03 Dec, 12:00 PM IST"], "ts": "2026-12-02T12:01:46", "event": "drafted_pending_approval"}
+{"id": "10", "ts": "2026-12-02T12:01:46", "event": "followup_added"}
+{"id": "11", "intent": {"intent": "job_request", "confidence": 0.95, "deadline": null}, "ts": "2026-12-02T12:01:50", "event": "skipped"}
+{"ts": "2026-12-02T12:01:50", "event": "run_end"}
+{"ts": "2026-12-02T12:02:20", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-02T12:48:24", "event": "run_start"}
+{"ts": "2026-12-02T12:48:32", "event": "run_end"}
+{"ts": "2026-12-02T12:49:03", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-02T12:50:31", "event": "run_start"}
+{"id": "12", "intent": {"intent": "job_request", "confidence": 0.98, "deadline": null}, "ts": "2026-12-02T12:50:45", "event": "skipped"}
+{"ts": "2026-12-02T12:50:45", "event": "run_end"}
+{"ts": "2026-12-02T12:51:15", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-02T12:53:11", "event": "run_start"}
+{"ts": "2026-12-02T12:53:18", "event": "run_end"}
+{"ts": "2026-12-02T12:53:48", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-02T13:06:28", "event": "run_start"}
+{"id": "13", "to": "faaakee97@gmail.com", "ts": "2026-12-02T13:06:44", "event": "drafted_pending_approval"}
+{"ts": "2026-12-02T13:06:44", "event": "run_end"}
+{"ts": "2026-12-02T13:07:14", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-02T16:31:43", "event": "run_start"}
+{"id": "1", "error": "draft_reply() got an unexpected keyword argument 'attachments'", "ts": "2026-12-02T16:31:59", "event": "error"}
+{"ts": "2026-12-02T16:31:59", "event": "run_end"}
+{"ts": "2026-12-02T16:32:13", "event": "halt_by_user"}
+{"ts": "2026-12-02T16:32:46", "event": "run_start"}
+{"id": "1", "to": "faaakee97@gmail.com", "attachment": "resume", "ts": "2026-12-02T16:32:56", "event": "drafted_pending_approval"}
+{"ts": "2026-12-02T16:32:56", "event": "run_end"}
+{"ts": "2026-12-02T16:33:26", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-02T17:21:50", "event": "run_start"}
+{"id": "2", "to": "faaakee97@gmail.com", "attachment": "resume", "ts": "2026-12-02T17:22:00", "event": "drafted_pending_approval"}
+{"ts": "2026-12-02T17:22:00", "event": "run_end"}
+{"ts": "2026-12-02T17:22:30", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-03T19:35:17", "event": "run_start"}
+{"id": "3", "error": "'NoneType' object has no attribute 'lower'", "ts": "2026-12-03T19:35:22", "event": "error"}
+{"ts": "2026-12-03T19:35:22", "event": "run_end"}
+{"ts": "2026-12-03T19:35:52", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-03T19:39:06", "event": "run_start"}
+{"id": "3", "error": "'str' object has no attribute 'startwith'", "ts": "2026-12-03T19:39:16", "event": "error"}
+{"ts": "2026-12-03T19:39:16", "event": "run_end"}
+{"ts": "2026-12-03T19:39:46", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-03T19:40:24", "event": "run_start"}
+{"id": "3", "to": "faaakee97@gmail.com", "attachment": "resume", "ts": "2026-12-03T19:40:45", "event": "drafted_pending_approval"}
+{"ts": "2026-12-03T19:40:45", "event": "run_end"}
+{"ts": "2026-12-03T19:41:15", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-03T19:56:15", "event": "run_start"}
+{"ts": "2026-12-03T19:56:17", "event": "run_end"}
+{"ts": "2026-12-03T19:56:40", "event": "halt_by_user"}
+{"ts": "2026-12-03T20:00:07", "event": "run_start"}
+{"ts": "2026-12-03T20:01:19", "event": "halt_by_user"}
+{"ts": "2026-12-03T20:01:40", "event": "run_start"}
+{"id": "4", "to": "faakee196@gmail.com", "attachment": "resume", "ts": "2026-12-03T20:02:02", "event": "drafted_pending_approval"}
+{"id": "4", "ts": "2026-12-03T20:02:02", "event": "followup_added"}
+{"id": "5", "to": "faaakee97@gmail.com", "attachment": "resume", "ts": "2026-12-03T20:02:26", "event": "drafted_pending_approval"}
+{"id": "5", "ts": "2026-12-03T20:02:26", "event": "followup_added"}
+{"ts": "2026-12-03T20:02:26", "event": "run_end"}
+{"ts": "2026-12-03T20:02:56", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-03T20:53:38", "event": "run_start"}
+{"id": "4", "to": "faaakee97@gmail.com", "attachment": "resume", "ts": "2026-12-03T20:53:53", "event": "drafted_pending_approval"}
+{"id": "4", "ts": "2026-12-03T20:53:53", "event": "followup_added"}
+{"ts": "2026-12-03T20:53:53", "event": "run_end"}
+{"ts": "2026-12-03T20:54:23", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-03T22:23:23", "event": "run_start"}
+{"ts": "2026-12-03T22:23:32", "event": "run_end"}
+{"ts": "2026-12-03T22:24:02", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-03T22:31:46", "event": "run_start"}
+{"id": "5", "intent": {"intent": "academic", "confidence": 0.95, "deadline": "10-12-2026"}, "ts": "2026-12-03T22:32:07", "event": "skipped"}
+{"ts": "2026-12-03T22:32:07", "event": "run_end"}
+{"ts": "2026-12-03T22:32:37", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-03T22:38:02", "event": "run_start"}
+{"id": "6", "intent": {"intent": "academic", "confidence": 0.95, "deadline": "10-12-2026"}, "ts": "2026-12-03T22:38:11", "event": "skipped"}
+{"ts": "2026-12-03T22:38:11", "event": "run_end"}
+{"ts": "2026-12-03T22:38:41", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-03T22:40:30", "event": "run_start"}
+{"ts": "2026-12-03T22:40:40", "event": "run_end"}
+{"ts": "2026-12-03T22:41:10", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-03T22:43:23", "event": "run_start"}
+{"id": "7", "intent": {"intent": "academic", "confidence": 0.95, "deadline": "12 Dec 2026"}, "ts": "2026-12-03T22:43:34", "event": "skipped"}
+{"ts": "2026-12-03T22:43:34", "event": "run_end"}
+{"ts": "2026-12-03T22:44:04", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-03T22:47:53", "event": "run_start"}
+{"id": "8", "ts": "2026-12-03T22:48:02", "event": "followup_added"}
+{"ts": "2026-12-03T22:48:02", "event": "run_end"}
+{"ts": "2026-12-03T22:48:32", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-03T22:57:21", "event": "run_start"}
+{"ts": "2026-12-03T22:57:28", "event": "run_end"}
+{"ts": "2026-12-03T22:57:58", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-04T10:21:50", "event": "run_start"}
+{"ts": "2026-12-04T10:21:55", "event": "run_end"}
+{"ts": "2026-12-04T10:22:25", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-04T10:24:19", "event": "run_start"}
+{"id": "9", "ts": "2026-12-04T10:24:49", "event": "followup_added"}
+{"ts": "2026-12-04T10:24:49", "event": "run_end"}
+{"ts": "2026-12-04T10:25:19", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-04T10:34:56", "event": "run_start"}
+{"id": "10", "ts": "2026-12-04T10:35:35", "event": "followup_added"}
+{"ts": "2026-12-04T10:35:35", "event": "run_end"}
+{"ts": "2026-12-04T10:36:05", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-04T10:38:30", "event": "run_start"}
+{"id": "11", "ts": "2026-12-04T10:38:42", "event": "followup_added"}
+{"ts": "2026-12-04T10:38:42", "event": "run_end"}
+{"ts": "2026-12-04T10:39:12", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-04T10:40:49", "event": "run_start"}
+{"id": "12", "to": "faaakee97@gmail.com", "attachment": "resume", "ts": "2026-12-04T10:41:11", "event": "drafted_pending_approval"}
+{"id": "12", "ts": "2026-12-04T10:41:11", "event": "followup_added"}
+{"ts": "2026-12-04T10:41:11", "event": "run_end"}
+{"ts": "2026-12-04T10:41:41", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-04T10:43:52", "event": "run_start"}
+{"id": "13", "ts": "2026-12-04T10:44:02", "event": "followup_added"}
+{"ts": "2026-12-04T10:44:02", "event": "run_end"}
+{"ts": "2026-12-04T10:44:32", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-04T12:27:56", "event": "run_start"}
+{"id": "14", "error": "cannot access local variable 'prompt' where it is not associated with a value", "ts": "2026-12-04T12:28:04", "event": "error"}
+{"ts": "2026-12-04T12:28:04", "event": "run_end"}
+{"ts": "2026-12-04T12:28:34", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-04T12:28:55", "event": "run_start"}
+{"error": "'NoneType' object is not iterable", "ts": "2026-12-04T12:29:19", "event": "classifier_error"}
+{"id": "14", "intent": {"intent": "others", "confidence": 0.0, "deadline": "NA"}, "ts": "2026-12-04T12:29:19", "event": "skipped"}
+{"ts": "2026-12-04T12:29:19", "event": "run_end"}
+{"ts": "2026-12-04T12:29:49", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-04T12:30:29", "event": "run_start"}
+{"ts": "2026-12-04T12:30:37", "event": "run_end"}
+{"ts": "2026-12-04T12:31:07", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-04T12:35:15", "event": "run_start"}
+{"error": "'NoneType' object is not iterable", "ts": "2026-12-04T12:35:49", "event": "classifier_error"}
+{"id": "15", "intent": {"intent": "others", "confidence": 0.0, "deadline": "NA"}, "ts": "2026-12-04T12:35:49", "event": "skipped"}
+{"ts": "2026-12-04T12:35:49", "event": "run_end"}
+{"ts": "2026-12-04T12:36:19", "event": "halt_by_kill_switch"}
+{"error": "'NoneType' object is not iterable", "ts": "2026-12-04T12:40:24", "event": "classifier_error"}
+{"error": "2 validation errors for Result\nintent\n  Input should be 'Meeting', 'job_request', 'advertisement', 'academic' or 'others' [type=literal_error, input_value='meeting_request', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\nconfidence\n  Input should be less than or equal to 0 [type=less_than_equal, input_value=0.98, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.14/v/less_than_equal", "ts": "2026-12-05T15:59:28", "event": "classifier_error"}
+{"ts": "2026-12-05T16:03:00", "event": "run_start"}
+{"error": "'NoneType' object is not iterable", "ts": "2026-12-05T16:03:39", "event": "classifier_error"}
+{"id": "16", "intent": {"intent": "others", "confidence": 0.0, "deadline": "NA"}, "ts": "2026-12-05T16:03:39", "event": "skipped"}
+{"ts": "2026-12-05T16:03:39", "event": "run_end"}
+{"ts": "2026-12-05T16:04:09", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-05T16:04:40", "event": "run_start"}
+{"ts": "2026-12-05T16:04:47", "event": "run_end"}
+{"ts": "2026-12-05T16:05:17", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-05T16:10:01", "event": "run_start"}
+{"ts": "2026-12-05T16:10:14", "event": "run_end"}
+{"ts": "2026-12-05T16:10:44", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-05T16:11:39", "event": "run_start"}
+{"ts": "2026-12-05T16:11:47", "event": "run_end"}
+{"ts": "2026-12-05T16:12:17", "event": "halt_by_kill_switch"}
+{"ts": "2026-12-05T16:13:28", "event": "run_start"}
+{"error": "'NoneType' object is not iterable", "ts": "2026-12-05T16:13:55", "event": "classifier_error"}
+{"id": "17", "intent": {"intent": "others", "confidence": 0.0, "deadline": "NA"}, "ts": "2026-12-05T16:13:55", "event": "skipped"}
+{"ts": "2026-12-05T16:13:55", "event": "run_end"}
+{"ts": "2026-12-05T16:14:25", "event": "halt_by_kill_switch"}
+{"error": "'NoneType' object is not iterable", "ts": "2026-12-05T16:16:53", "event": "classifier_error"}
+{"error": "'NoneType' object is not iterable", "ts": "2026-12-05T16:18:00", "event": "classifier_error"}
